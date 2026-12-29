@@ -1,0 +1,390 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: site-connector 0.1.0\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "Connects this site to the panel. Every command is signed and checked locally; plugin and theme updates need an approved plan and come with a verified snapshot, a rollback grant and a local guard. Encrypted incremental backups and full restore run in short ticks; a restore that fails while swapping is undone automatically. Login to wp-admin from the panel exists only when enabled here, for accounts whose owners enabled it."
+msgstr "Łączy tę stronę z panelem. Każde polecenie jest podpisane i sprawdzane lokalnie; aktualizacje wtyczek i motywów wymagają zatwierdzonego planu i mają sprawdzoną kopię, uprawnienie do cofnięcia i lokalnego strażnika. Szyfrowane kopie przyrostowe i pełne przywracanie działają w krótkich krokach; przywracanie, które zawiedzie w trakcie podmiany, jest cofane automatycznie. Logowanie do wp-admin z panelu istnieje tylko wtedy, gdy włączono je tutaj, i tylko dla kont, których właściciele je włączyli."
+
+msgid "This plugin needs 64-bit PHP."
+msgstr "Ta wtyczka wymaga 64-bitowego PHP."
+
+msgid "This plugin needs 64-bit PHP. It is inactive."
+msgstr "Ta wtyczka wymaga 64-bitowego PHP. Nie działa."
+
+msgid "This copy of the connector was not built (generated/build.php is missing or invalid). It is inactive."
+msgstr "Ta kopia connectora nie została zbudowana (brak lub błąd pliku generated/build.php). Nie działa."
+
+msgid "No trustworthy Ed25519 library was found (neither ext-sodium nor the sodium_compat bundled with WordPress). The connector is inactive."
+msgstr "Nie znaleziono zaufanej biblioteki Ed25519 (ani ext-sodium, ani sodium_compat dołączonego do WordPressa). Connector nie działa."
+
+msgid "Wrong password."
+msgstr "Błędne hasło."
+
+msgid "Tick the confirmation first."
+msgstr "Najpierw zaznacz potwierdzenie."
+
+msgid "Disconnected. Keys, state and stored receipts were removed."
+msgstr "Odłączono. Klucze, stan i zapisane potwierdzenia zostały usunięte."
+
+msgid "Safe mode ended. The higher operation counter was kept."
+msgstr "Tryb bezpieczny zakończony. Zachowano wyższy licznik operacji."
+
+msgid "Safe mode could not be ended."
+msgstr "Nie udało się zakończyć trybu bezpiecznego."
+
+msgid "Multisite is not supported yet. This site cannot be connected."
+msgstr "Multisite nie jest jeszcze obsługiwany. Tej strony nie można połączyć."
+
+msgid "This site is already connected."
+msgstr "Ta strona jest już połączona."
+
+#, php-format
+msgid "Signature checks on this server are too slow (%d ms, limit 200 ms). Ask the host to enable the PHP sodium extension."
+msgstr "Sprawdzanie podpisów na tym serwerze trwa za długo (%d ms, limit 200 ms). Poproś hosting o włączenie rozszerzenia PHP sodium."
+
+msgid "The connector could not store its keys on this server."
+msgstr "Connector nie może zapisać swoich kluczy na tym serwerze."
+
+msgid "Confirm with your WordPress password"
+msgstr "Potwierdź swoim hasłem WordPress"
+
+msgid "Organization"
+msgstr "Organizacja"
+
+msgid "Approver"
+msgstr "Zatwierdzający"
+
+msgid "Permissions"
+msgstr "Uprawnienia"
+
+msgid "Signed, allow-listed commands only. The panel can read (inventory, environment, scans); every change also needs the approver's signature: updates and their rollback, backups and restores, plugin and theme actions, database clean-ups, file quarantine, the search-engine visibility and major-release settings, and panel login to wp-admin when this site enables it."
+msgstr "Tylko podpisane polecenia z listy dozwolonych. Panel może odczytywać (inwentarz, środowisko, skany); każda zmiana wymaga też podpisu zatwierdzającego: aktualizacje i ich cofnięcie, kopie i przywracanie, działania na wtyczkach i motywach, czyszczenie bazy danych, kwarantanna plików, ustawienia widoczności w wyszukiwarkach i dużych aktualizacji oraz logowanie z panelu do wp-admin, jeśli ta strona je włączy."
+
+msgid "outside the web root"
+msgstr "poza katalogiem publicznym serwera"
+
+msgid "in wp-content (protected directory)"
+msgstr "w wp-content (chroniony katalog)"
+
+msgid "none: no rewind protection on this host"
+msgstr "brak: na tym hostingu nie ma ochrony przed cofnięciem stanu"
+
+msgid "Connected"
+msgstr "Połączono"
+
+#, php-format
+msgid "Safe mode: %s. Only read commands are accepted."
+msgstr "Tryb bezpieczny: %s. Przyjmowane są tylko polecenia odczytu."
+
+msgid "The database looks restored from an older copy. Commands are refused until you confirm with your password."
+msgstr "Baza danych wygląda na odtworzoną ze starszej kopii. Polecenia są odrzucane, dopóki nie potwierdzisz hasłem."
+
+msgid "Allow and leave safe mode"
+msgstr "Zezwól i wyjdź z trybu bezpiecznego"
+
+msgid "Site ID"
+msgstr "ID strony"
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Paired at"
+msgstr "Data połączenia"
+
+msgid "Operation counter"
+msgstr "Licznik operacji"
+
+msgid "State file"
+msgstr "Plik stanu"
+
+msgid "Signature library"
+msgstr "Biblioteka podpisów"
+
+msgid "Disconnect from the panel"
+msgstr "Odłącz od panelu"
+
+msgid "I understand that the panel will lose access to this site."
+msgstr "Rozumiem, że panel straci dostęp do tej strony."
+
+msgid "Disconnect"
+msgstr "Odłącz"
+
+# Slice 10 (connector 0.8.0): panel login
+
+msgid "Panel login is allowed on this site. Each account still has to enable it for itself."
+msgstr "Logowanie z panelu jest dozwolone na tej stronie. Każde konto musi je jeszcze włączyć samo dla siebie."
+
+msgid "Panel login is turned off. All sessions opened from the panel were ended."
+msgstr "Logowanie z panelu jest wyłączone. Wszystkie sesje otwarte z panelu zostały zakończone."
+
+msgid "Saved."
+msgstr "Zapisano."
+
+msgid "Panel login is turned off for your account."
+msgstr "Logowanie z panelu na Twoje konto jest wyłączone."
+
+msgid "Panel login is turned off for that account."
+msgstr "Logowanie z panelu na to konto jest wyłączone."
+
+msgid "The session was ended."
+msgstr "Sesja została zakończona."
+
+msgid "Panel login is enabled for your account."
+msgstr "Logowanie z panelu na Twoje konto jest włączone."
+
+msgid "This account can install and edit code. Tick the confirmation first."
+msgstr "To konto może instalować i edytować kod. Najpierw zaznacz potwierdzenie."
+
+msgid "Panel login is not available in this version of the connector."
+msgstr "Logowanie z panelu nie jest dostępne w tej wersji łącznika."
+
+msgid "Panel login is off on this site."
+msgstr "Logowanie z panelu jest wyłączone na tej stronie."
+
+msgid "Only the owner of an account can enable panel login for it."
+msgstr "Logowanie z panelu może włączyć tylko właściciel konta."
+
+msgid "Panel login"
+msgstr "Logowanie z panelu"
+
+msgid "The connector never creates WordPress accounts and never changes roles or passwords. A person from the panel can only log in to an account whose owner enabled it here, after signing in to the panel."
+msgstr "Connector nigdy nie tworzy kont WordPress i nie zmienia ról ani haseł. Osoba z panelu może zalogować się tylko na konto, którego właściciel włączył tu logowanie, i tylko po zalogowaniu się do panelu."
+
+msgid "This site does not use HTTPS: panel login is not possible."
+msgstr "Ta strona nie używa HTTPS: logowanie z panelu nie jest możliwe."
+
+msgid "Login without HTTPS (developer mode)."
+msgstr "Logowanie bez HTTPS (tryb deweloperski)."
+
+msgid "Too many failed panel logins: closed until %s."
+msgstr "Za dużo nieudanych logowań z panelu: zamknięte do %s."
+
+msgid "Logging in to wp-admin from the panel %s is allowed."
+msgstr "Logowanie do wp-admin z panelu %s jest dozwolone."
+
+msgid "Turn off panel login"
+msgstr "Wyłącz logowanie z panelu"
+
+msgid "Allow logging in to wp-admin from the panel %s"
+msgstr "Pozwól logować się do wp-admin z panelu %s"
+
+msgid "Allow panel login"
+msgstr "Pozwól logować się z panelu"
+
+msgid "Two-factor authentication"
+msgstr "Uwierzytelnianie dwuskładnikowe"
+
+msgid "A two-factor plugin is active. Panel login replaces this site's 2FA with the sign-in to the panel %s."
+msgstr "Działa wtyczka 2FA. Logowanie z panelu zastępuje 2FA tej strony zalogowaniem do panelu %s."
+
+msgid "No two-factor plugin detected. A panel login relies on the sign-in to the panel."
+msgstr "Nie wykryto wtyczki 2FA. Logowanie z panelu opiera się na zalogowaniu do panelu."
+
+msgid "Require this site's 2FA also for panel logins"
+msgstr "Wymagaj 2FA strony także przy logowaniu z panelu"
+
+msgid "Password (needed to stop requiring 2FA)"
+msgstr "Hasło (potrzebne, żeby przestać wymagać 2FA)"
+
+msgid "Save"
+msgstr "Zapisz"
+
+msgid "My account"
+msgstr "Moje konto"
+
+msgid "Panel logins (24 h): %d"
+msgstr "Logowania z panelu (24 h): %d"
+
+msgid "Accounts with panel login enabled"
+msgstr "Konta z włączonym logowaniem z panelu"
+
+msgid "None."
+msgstr "Brak."
+
+msgid "Login"
+msgstr "Login"
+
+msgid "Role"
+msgstr "Rola"
+
+msgid "Can change code"
+msgstr "Prawo do kodu"
+
+msgid "Enabled"
+msgstr "Włączono"
+
+msgid "Last login"
+msgstr "Ostatnie logowanie"
+
+msgid "yes"
+msgstr "tak"
+
+msgid "no"
+msgstr "nie"
+
+msgid "Disable"
+msgstr "Wyłącz"
+
+msgid "Active sessions from the panel"
+msgstr "Aktywne sesje z panelu"
+
+msgid "Account"
+msgstr "Konto"
+
+msgid "Person in the panel"
+msgstr "Osoba z panelu"
+
+msgid "From"
+msgstr "Od"
+
+msgid "Until"
+msgstr "Do"
+
+msgid "End"
+msgstr "Zakończ"
+
+msgid "Recent logins"
+msgstr "Ostatnie logowania"
+
+msgid "Time"
+msgstr "Czas"
+
+msgid "Result"
+msgstr "Wynik"
+
+msgid "logged in"
+msgstr "zalogowano"
+
+msgid "ended: %s"
+msgstr "zakończono: %s"
+
+msgid "waiting for the browser"
+msgstr "czeka na przeglądarkę"
+
+msgid "refused: %s"
+msgstr "odmowa: %s"
+
+msgid "Panel login is enabled for your account (%1$s, %2$s)."
+msgstr "Logowanie z panelu na Twoje konto jest włączone (%1$s, %2$s)."
+
+msgid "Turn off for my account"
+msgstr "Wyłącz dla mojego konta"
+
+msgid "Turn on panel login for the site first."
+msgstr "Najpierw włącz logowanie z panelu dla strony."
+
+msgid "Allow logging in from the panel to my account (%1$s, %2$s)"
+msgstr "Pozwól logować się z panelu na moje konto (%1$s, %2$s)"
+
+msgid "I understand that this account can install and edit code (plugins, themes). Panel login gives the same power."
+msgstr "Rozumiem, że to konto może instalować i edytować kod (wtyczki, motywy). Logowanie z panelu daje tę samą moc."
+
+msgid "Allow for my account"
+msgstr "Pozwól dla mojego konta"
+
+msgid "The connector never creates WordPress accounts and never changes roles or passwords."
+msgstr "Connector nigdy nie tworzy kont WordPress i nie zmienia ról ani haseł."
+
+msgid "Turn off panel login for my account"
+msgstr "Wyłącz logowanie z panelu na moje konto"
+
+msgid "Login link not valid"
+msgstr "Link logowania nieważny"
+
+msgid "The login link has expired or was already used. Go back to the panel and click \"WP Admin\" again."
+msgstr "Link logowania wygasł albo został już użyty. Wróć do panelu i kliknij „WP Admin” jeszcze raz."
+
+msgid "[%1$s] Login from the panel to your account"
+msgstr "[%1$s] Logowanie z panelu na Twoje konto"
+
+msgid "%1$s from %2$s logged in to your account %3$s through the panel.\n\nIf you do not expect this, turn off panel login in Settings → %4$s → Panel login."
+msgstr "%1$s z %2$s zalogował(a) się na Twoje konto %3$s przez panel.\n\nJeśli tego nie oczekujesz, wyłącz logowanie z panelu w Ustawienia → %4$s → Logowanie z panelu."
+
+msgid "Logged in from the panel %1$s by %2$s — session until %3$s"
+msgstr "Zalogowano z panelu %1$s przez %2$s — sesja do %3$s"
+
+msgid "Log out"
+msgstr "Wyloguj"
+
+msgid "You were logged in from the panel by %1$s (%2$s). This session ends at %3$s."
+msgstr "Zalogowano Cię z panelu: %1$s (%2$s). Ta sesja kończy się o %3$s."
+
+# Slice 10 review fixes (connector 0.8.0)
+
+msgid "Not possible in a session opened from the panel: log in with your own password to change passwords, e-mail addresses, application passwords or to add accounts."
+msgstr "Niedostępne w sesji otwartej z panelu: zaloguj się własnym hasłem, żeby zmieniać hasła, adresy e-mail, hasła aplikacji albo dodawać konta."
+
+# D48 / D49: major WordPress releases on the settings page (connector 0.8.6)
+
+#, php-format
+msgid "Major WordPress releases are installed by the panel (since %s)."
+msgstr "Duże aktualizacje WordPressa instaluje panel (od %s)."
+
+msgid "So WordPress hides its own switch for them on Dashboard → Updates. To let WordPress install them itself again, choose “Hand back to WordPress” for this site in the panel."
+msgstr "Dlatego WordPress ukrywa swój przełącznik dla nich w Kokpit → Aktualizacje. Aby WordPress znów instalował je sam, wybierz w panelu dla tej strony „Oddaj WordPressowi”."
+
+#, php-format
+msgid "Major WordPress releases are installed by WordPress itself again (since %1$s): no command came from the panel for 30 days (the last one: %2$s). The panel can take them over again."
+msgstr "Duże aktualizacje WordPressa znów instaluje sam WordPress (od %1$s): przez 30 dni nie przyszło żadne polecenie z panelu (ostatnie: %2$s). Panel może je przejąć z powrotem."
+
+msgid "Connection key"
+msgstr "Klucz połączenia"
+
+msgid "Copy this key and paste it in the panel under “Add a site”. The panel connects this site at once."
+msgstr "Skopiuj ten klucz i wklej go w panelu w „Dodaj stronę”. Panel od razu połączy tę stronę."
+
+msgid "Copy the key"
+msgstr "Kopiuj klucz"
+
+msgid "Copied"
+msgstr "Skopiowano"
+
+msgid "Do not send this key to anyone: whoever pastes it into their own panel gets control of this site."
+msgstr "Nie wysyłaj tego klucza nikomu: kto wklei go w swoim panelu, przejmie kontrolę nad tą stroną."
+
+msgid "The key works once, until %s. This page notices by itself when the site is connected."
+msgstr "Klucz działa raz, do: %s. Ta strona sama zauważy, że połączenie jest gotowe."
+
+msgid "What the panel can do on this site"
+msgstr "Co panel może robić na tej stronie"
+
+msgid "Make a new key"
+msgstr "Utwórz nowy klucz"
+
+msgid "This is a new key. The one before it no longer works."
+msgstr "To jest nowy klucz. Poprzedni już nie działa."
+
+msgid "Connect again: show a new key"
+msgstr "Połącz ponownie: pokaż nowy klucz"
+
+msgid "Show the connection key"
+msgstr "Pokaż klucz połączenia"
+
+msgid "%s: one step left. Copy the connection key and paste it in the panel."
+msgstr "%s: został jeden krok. Skopiuj klucz połączenia i wklej go w panelu."
+
+msgid "The site address in Settings → General (Site Address) is not a valid address, so there is no key to show."
+msgstr "Adres witryny w Ustawieniach ogólnych nie jest poprawnym adresem, więc nie ma klucza do pokazania."
+
+msgid "The signed description of the new version could not be read. Nothing was changed; try again later."
+msgstr "Nie udało się odczytać podpisanego opisu nowej wersji. Nic nie zmieniono, spróbuj później."
+
+msgid "This version is already installed. Nothing was changed."
+msgstr "Ta wersja jest już zainstalowana. Nic nie zmieniono."
+
+msgid "A backup is being restored on this site. Update the plugin when it ends."
+msgstr "Na tej stronie trwa przywracanie kopii. Zaktualizuj wtyczkę, gdy się skończy."
+
+msgid "WordPress cannot write a temporary file. Nothing was changed."
+msgstr "WordPress nie może zapisać pliku tymczasowego. Nic nie zmieniono."
+
+msgid "The new version could not be downloaded. Nothing was changed; try again later."
+msgstr "Nie udało się pobrać nowej wersji. Nic nie zmieniono, spróbuj później."
+
+msgid "The downloaded file is not the signed version, so it was not installed. Nothing was changed."
+msgstr "Pobrany plik nie jest podpisaną wersją, więc go nie zainstalowano. Nic nie zmieniono."
